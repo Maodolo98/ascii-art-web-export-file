@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>ASCII Art WEB</title>
+	<link href="/static/stylesheet.css" rel="stylesheet"/>
+</head>
+<body>
+
+	<!-- <div class="navbar">
+		<h1>Ascii art web</h1>
+		<ul>
+
+			<li><a href="#">Accueil</a></li>
+			<li><a href="#">Formation</a></li>
+			<li><a href="aide">Aide</a></li>
+		</ul>
+		<img class="logo" src="/static/asset/ascii.png" alt="">
+	</div> -->
+	
+	<div class="back">
+		<h1>ASCII Art Generator</h1>
+		
+		
+		<form action="/ascii-art" method="POST">
+			<textarea name="text" rows="5" cols="40" placeholder="Entrez votre texte ici"></textarea>
+			<br> <br>
+			<select name="banner" class="cursor">.html
+				<option value="standard">Standard</option>
+				<option value="thinkertoy">Thinkertoy</option>
+				<option value="shadow">Shadow</option>
+			</select>
+			<br> <br>
+			<input type="submit" value="Générer ASCII Art">
+		</form>
+	</div>
+	<div class="result">
+
+		{{if .Result}}
+		<h2>Résultat:</h2>
+		<div class="pre">
+			<pre><br>{{.Result}}</pre>
+		</div>
+		<form action="/download" method="POST">
+			<input type="hidden" name="result" value="{{.Result}}">
+			<input type="submit" value="Télécharger">
+		</form>
+		{{end}}	
+	</div>
+	<!-- <footer> &copy; edition 2023 by &cacute; zone01 project</footer> -->
+</body>
+</html>
+
