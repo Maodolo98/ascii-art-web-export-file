@@ -8,7 +8,7 @@ body{
     background-image: url("asset/tomback.png");
     background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;
+    
     display: flex;
     flex-direction: row;
     /* gap: 20px; */
@@ -22,6 +22,12 @@ body{
     color: #fff;
 }
 
+@media screen and (max-width: 880px) {
+    body {
+      display: grid;
+      grid-template-columns: auto;
+    }
+  }
 
 
 /* .logo{
