@@ -10,15 +10,21 @@ body{
     background-size: cover;
     background-repeat: no-repeat;
     display: flex;
+    flex-direction: row;
     /* gap: 20px; */
-    align-items: center;
     justify-content: center;
+    align-content: center;
+    align-items: center;
+    grid-gap: 40px;
     
+}
+.result h2{
+    color: #fff;
 }
 
 
 
-.logo{
+/* .logo{
     margin-left: auto;
    height: 32px;
    width: 32px;
@@ -32,12 +38,12 @@ body{
     background-color: blue;
     width: 100%;
     justify-content: space-between;
-    /* height: 20%;
+     height: 20%;
     border-radius: 4px;
     overflow: hidden; */
     
-}
-.navbar h1, a{
+*/
+/* .navbar h1, a{
     text-decoration: none;
     color: #ffffff;
 }
@@ -48,43 +54,40 @@ body{
     list-style: none;
 } */
 /* Changement de couleur au survol des liens */
-.navbar a:hover {
+/* .navbar a:hover {
     background-color: #555;
-}
+} */ */ */
 
 .back {
-    /* display: flex; */
-    /* flex-direction: column; */
-    /* flex-wrap: wrap; */
     font-family: 'Montserrat', sans-serif;
-/*     background: linear-gradient(to bottom, #9ff0f0, #c2ccb2);
- */    text-align: center;
-    /* margin: auto; */
-    
-
+    text-align: center;
+    border: 2px solid #0046d1;
+    justify-content: center;
+    align-items: center;
     width: 50%;
     height: 100%; 
-   /* background-image: url("asset/asciii.jpg"); */
-   background-position: center; /* Centre l'image dans le conteneur */
-   background-size: cover; /* Redimensionne l'image pour remplir le conteneur */
+    background-position: center; 
+    background-size: cover;
+}
+
+.back h1{
+    color: #fff;
 }
 
 
-.result{
+
+/* .result{
     margin: auto;
     text-align: center;
     height: 50%;
     width: 50%;
     
-    /* background: radial-gradient(106.00% 103.12% at 269.93% -202.57%, #2BE0F9 0%, rgba(43.08, 224.43, 249.16, 0) 80%) */
-}
+     background: radial-gradient(106.00% 103.12% at 269.93% -202.57%, #2BE0F9 0%, rgba(43.08, 224.43, 249.16, 0) 80%) */
+ */
 .result{
     overflow: auto;
 }
 
-h1 {
-    color: #333;
-}
 form {
     box-sizing: border-box;
     border-radius: 8px;
@@ -111,8 +114,9 @@ select {
     border-radius: 4px;
 }
 input[type="submit"] {
-    box-sizing: border-box;
+    /* box-sizing: border-box; */
     /* margin: auto; */
+ 
     font-family: 'Montserrat', sans-serif;
     font-size: 14px;
     text-transform: uppercase;
@@ -138,7 +142,7 @@ h2 {
 .pre {
     margin: auto;
     padding: 10px;
-    box-shadow: 0 4px 8px 0 rgb(255, 255, 255);
+    box-shadow: 0 4px 8px 0 #0046d1;
     border-radius: 40px;
     max-width: 400px;
     max-height: 200px;
