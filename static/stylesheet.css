@@ -15,63 +15,23 @@ body{
     justify-content: center;
     align-content: center;
     align-items: center;
-    grid-gap: 40px;
+    grid-gap: 30px;
     
 }
 .result h2{
     color: #fff;
 }
 
-@media screen and (max-width: 880px) {
-    body {
-      display: grid;
-      grid-template-columns: auto;
-    }
-  }
-
-
-/* .logo{
-    margin-left: auto;
-   height: 32px;
-   width: 32px;
-   
-}
-.navbar {
-    display: grid;
-    grid-template-columns: 20% 60% 20%;
-    color: white;
-    align-items: center;
-    background-color: blue;
-    width: 100%;
-    justify-content: space-between;
-     height: 20%;
-    border-radius: 4px;
-    overflow: hidden; */
-    
-*/
-/* .navbar h1, a{
-    text-decoration: none;
-    color: #ffffff;
-}
- .navbar ul {
-    display: flex;
-    flex-wrap: wrap;
-   justify-content: space-between;
-    list-style: none;
-} */
-/* Changement de couleur au survol des liens */
-/* .navbar a:hover {
-    background-color: #555;
-} */ */ */
-
 .back {
+    /* margin: auto; */
     font-family: 'Montserrat', sans-serif;
     text-align: center;
     border: 2px solid #0046d1;
     justify-content: center;
     align-items: center;
     width: 50%;
-    height: 100%; 
+    max-width: 100%;
+    /* height: 100%;  */
     background-position: center; 
     background-size: cover;
 }
@@ -79,17 +39,60 @@ body{
 .back h1{
     color: #fff;
 }
+@media screen and (max-width: 880px) {
+    body {
+      display: grid;
+      grid-template-columns: auto;
+
+    }
+    .back{
+        width: 100%;
+    }
+    h1{
+        font-size: 20px;
+    }
+    input[type="submit"] {
+        margin: 0;
+        padding: 0 0 ;
+        font-size: 50%;
+        width: 50%;
+        text-wrap: wrap;
+    }
+  }
 
 
 
-/* .result{
-    margin: auto;
-    text-align: center;
+
+@media screen and (max-width:640px) {
+    body{
+        display: block;
+    }
+    h1 {
+        font-size: 15px;
+    }
+
+    h2{
+        font-size: 10px;
+    }
+    input[type="submit"] {
+        margin: 0;
+        padding: 0 0 ;
+        font-size: 50%;
+        width: 50%;
+        text-wrap: wrap;
+    }
+}
+
+
+.result{
+    /* margin: auto; */
+    /* text-align: center;
     height: 50%;
-    width: 50%;
-    
-     background: radial-gradient(106.00% 103.12% at 269.93% -202.57%, #2BE0F9 0%, rgba(43.08, 224.43, 249.16, 0) 80%) */
- */
+    width: 50%; */
+    border: 2px solid #0046d1;
+    text-align: center;
+    align-items: center;
+}
 .result{
     overflow: auto;
 }
